@@ -9,7 +9,7 @@ Building responsive websites and practical web applications.
 
 ## Professional Summary
 
-Web developer with hands-on project experience building websites and web applications. I work with PHP and MySQL, as well as JavaScript and React-based tools. I enjoy turning ideas into clear, user-friendly interfaces and continue growing my full-stack skills through practical projects, including academic and scholarship platforms.
+Hi, I'm Prencis Diane Zolina, an aspiring web developer from the Philippines with a strong interest in continuous learning and professional growth. I'm open to opportunities where I can contribute, collaborate with others, and keep developing through meaningful work.
 
 ## Technical Skills
 
