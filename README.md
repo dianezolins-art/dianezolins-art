@@ -1,42 +1,47 @@
-<div align="center">
-  <h1>Prencis Diane Zolina</h1>
-  <p><strong>WEB DEVELOPER · CREATIVE PROBLEM SOLVER</strong></p>
-  <p>Building thoughtful digital experiences with code, curiosity, and creativity.</p>
-  <p>
-    <a href="https://dianezolins-art.github.io/website/">Visit my portfolio</a> ·
-    <a href="https://github.com/dianezolins-art?tab=repositories">Explore my GitHub</a> ·
-    <a href="mailto:dianezolins@gmail.com">Contact me</a>
-  </p>
-  <img src="https://raw.githubusercontent.com/dianezolins-art/website/main/images/diane-portrait.png" width="230" alt="Portrait of Prencis Diane Zolina" />
-</div>
+# Prencis Diane Zolina
 
----
+**Web Developer · Creative Problem Solver · Philippines**
 
-### About me
+I build useful websites and web applications, and I enjoy learning through hands-on projects.
 
-Hi, I'm **Prencis Diane Zolina**, a web developer from the Philippines. I enjoy turning ideas into useful websites and applications, learning new tools, and improving through hands-on projects.
+**[Visit my portfolio](https://dianezolins-art.github.io/website/)** · [GitHub projects](https://github.com/dianezolins-art?tab=repositories) · [Email me](mailto:dianezolins@gmail.com)
 
-### Skills & tools
+## About me
 
-<p>
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222" />
-  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+I'm a web developer who enjoys turning ideas into clear, user-friendly digital experiences. I have worked on portfolio websites, academic tools, and scholarship-management interfaces. I like combining thoughtful UI with practical functionality, and I'm continually growing my skills by building real projects.
 
-### Featured projects
+## Skills & tools
 
-| Project | What it is | Links |
-| --- | --- | --- |
-| **PractiCore** | A practical training and academic web application built with PHP and MySQL. | [Live site](https://practicore-ten.vercel.app) · [Source](https://github.com/dianezolins-art/Practicore) |
-| **Acadovia** | A scholarship application and management frontend for students and administrators. | [Source](https://github.com/dianezolins-art/acadovia) |
-| **Personal Website** | My collection of web exercises and personal website work. | [Source](https://github.com/dianezolins-art/website) · [Portfolio](https://dianezolins-art.github.io/website/) |
+- **Frontend:** HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS
+- **Backend & data:** PHP, MySQL, Supabase
+- **Developer tools:** Git, GitHub, npm, Vite
+- **Areas I enjoy:** Responsive web design, UI implementation, forms and workflows, student/admin applications
 
----
+## Featured projects
 
-<div align="center">
-  <sub>Thanks for stopping by — I'm always learning and building. ✨</sub>
-</div>
+### PractiCore
+A practical training and academic web application built with PHP and MySQL.
+
+[Open the live site](https://practicore-ten.vercel.app) · [View source](https://github.com/dianezolins-art/Practicore)
+
+### Acadovia
+A scholarship application and management frontend for students and administrators, built with React and Vite.
+
+[View source](https://github.com/dianezolins-art/acadovia)
+
+### Personal Website
+My personal portfolio and collection of web work, built with HTML, CSS, and JavaScript.
+
+[Open portfolio](https://dianezolins-art.github.io/website/) · [View source](https://github.com/dianezolins-art/website)
+
+## What I'm focused on
+
+- Creating clean, responsive interfaces
+- Building practical full-stack project experience
+- Learning modern web tools and improving with each project
+
+## Let's connect
+
+- **Email:** [dianezolins@gmail.com](mailto:dianezolins@gmail.com)
+- **Portfolio:** [dianezolins-art.github.io/website](https://dianezolins-art.github.io/website/)
+- **GitHub:** [@dianezolins-art](https://github.com/dianezolins-art)
